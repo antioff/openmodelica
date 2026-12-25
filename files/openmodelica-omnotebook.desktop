@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=OpenModelica Notebook
+Name[ru]=OpenModelica: учебная тетрадь (OMNotebook)
+Comment=Interactive notebooks with Modelica examples
+Comment[ru]=Интерактивные тетради с примерами Modelica
+Exec=OMNotebook %f
+Icon=omnotebook
+Terminal=false
+Categories=Education;Science;

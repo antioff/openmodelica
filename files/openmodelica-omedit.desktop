@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=OpenModelica Connection Editor
+Name[ru]=OpenModelica: редактор моделей (OMEdit)
+Comment=Modeling and simulation of physical systems in Modelica
+Comment[ru]=Моделирование технических систем на языке Modelica
+Exec=OMEdit %F
+Icon=omedit
+Terminal=false
+Categories=Education;Science;Engineering;
+MimeType=text/x-modelica;

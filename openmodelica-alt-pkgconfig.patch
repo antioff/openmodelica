@@ -1,0 +1,17 @@
+diff -ruN a/OMCompiler/3rdParty/CMakeLists.txt b/OMCompiler/3rdParty/CMakeLists.txt
+--- a/OMCompiler/3rdParty/CMakeLists.txt	2026-12-25 12:04:29.773710394 +0300
++++ b/OMCompiler/3rdParty/CMakeLists.txt	2026-12-25 12:04:29.791858594 +0300
+@@ -217,9 +217,11 @@
+ # libzmq
+ option(OM_USE_SYSTEM_ZMQ "Use system zmq" OFF)
+ if(OM_USE_SYSTEM_ZMQ)
+-  find_package(ZeroMQ CONFIG REQUIRED)
++  # ALT ships no CMake config for it, only a pkg-config file.
++  find_package(PkgConfig REQUIRED)
++  pkg_check_modules(ALT_ZMQ REQUIRED IMPORTED_TARGET GLOBAL libzmq)
+   add_library(zmq INTERFACE)
+-  target_link_libraries(zmq INTERFACE libzmq)
++  target_link_libraries(zmq INTERFACE PkgConfig::ALT_ZMQ)
+   add_library(omc::3rd::libzmq ALIAS zmq)
+ else()
+   set(ZMQ_BUILD_TESTS OFF CACHE BOOL "Build the tests for ZeroMQ")

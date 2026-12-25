@@ -1,0 +1,8 @@
+# Правила gear для openmodelica (AltLinux). Архивы в files/ готовит
+# prepare-sources.sh из официального архива исходников.
+spec: openmodelica.spec
+copy: files/*.tar.xz
+copy: files/*.desktop
+copy: files/*.mo
+copy: files/*.mos
+copy: *.patch

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=OpenModelica Shell
+Name[ru]=OpenModelica: командная строка (OMShell)
+Comment=Command window of the OpenModelica compiler
+Comment[ru]=Окно команд компилятора OpenModelica
+Exec=OMShell
+Icon=omshell
+Terminal=false
+Categories=Education;Science;

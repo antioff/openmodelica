@@ -1,0 +1,6 @@
+// Расчёт гидроудара: omc WaterHammer.mos
+loadFile("WaterHammer.mo"); getErrorString();
+simulate(WaterHammer, simflags="-lv=-LOG_SUCCESS"); getErrorString();
+print("До закрытия, бар:       " + String(val(pValve, 0.9)/1e5, significantDigits=4));
+print("После закрытия, бар:    " + String(val(pValve, 1.2)/1e5, significantDigits=4));
+print("Обратная волна, бар:    " + String(val(pValve, 3.2)/1e5, significantDigits=4));
