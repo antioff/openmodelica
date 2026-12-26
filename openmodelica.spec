@@ -50,7 +50,7 @@
 
 Name: openmodelica
 Version: 1.28.0
-Release: alt1
+Release: alt2
 Summary: Modeling and simulation environment based on the Modelica language
 License: AGPL-3.0-only OR OSMC-PL-1.8
 Group: Sciences/Mathematics
@@ -192,6 +192,10 @@ for f in omc OMSimulator OMShell-terminal \
 	ln -sr %buildroot%omdir/bin/$f %buildroot%_bindir/$f
 done
 
+# команды по имени пакета: окно (редактор моделей) и терминал (компилятор)
+ln -s OMEdit %buildroot%_bindir/openmodelica
+ln -s omc %buildroot%_bindir/openmodelica-cli
+
 mkdir -p %buildroot%_man1dir
 install -pm644 doc/manpages/*.1 %buildroot%_man1dir/
 rm -rf %buildroot%omdir/share/man
@@ -247,6 +251,7 @@ test -s WaterHammer.fmu
 grep -q "CPP OK" fmu.log
 
 %files
+%_bindir/openmodelica
 %_bindir/OMEdit
 %_bindir/OMNotebook
 %_bindir/OMPlot
@@ -274,6 +279,7 @@ grep -q "CPP OK" fmu.log
 
 %files omc
 %doc OSMC-License.txt OSMC-Runtime-License.txt README.md
+%_bindir/openmodelica-cli
 %_bindir/omc
 %_bindir/OMSimulator
 %_bindir/OMShell-terminal
@@ -304,5 +310,8 @@ grep -q "CPP OK" fmu.log
 %omdir/share/omlibrary
 
 %changelog
+* Sun Dec 27 2026 antioff <nobody@altlinux.org> 1.28.0-alt2
+- Added the commands openmodelica (OMEdit) and openmodelica-cli (omc).
+
 * Fri Dec 25 2026 antioff <nobody@altlinux.org> 1.28.0-alt1
 - Initial build for p11 (AltLinux).

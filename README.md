@@ -20,8 +20,8 @@ OpenModelica нужна для быстрых процессов, прежде �
 
 | Пакет | Что внутри |
 |---|---|
-| `openmodelica` | окна: редактор OMEdit, тетрадь OMNotebook, командное окно OMShell, графики OMPlot |
-| `openmodelica-omc` | компилятор `omc`, расчётные библиотеки, OMSimulator, текстовая `OMShell-terminal`, пример гидроудара |
+| `openmodelica` | окна: редактор OMEdit (команда `openmodelica` или `OMEdit`), тетрадь OMNotebook, командное окно OMShell, графики OMPlot |
+| `openmodelica-omc` | компилятор `omc` (он же `openmodelica-cli`), расчётные библиотеки, OMSimulator, текстовая `OMShell-terminal`, пример гидроудара |
 | `openmodelica-libraries` | стандартная библиотека Modelica 3.2.3, 4.0.0 и 4.1.0 для работы без Интернета |
 
 ### Установка
